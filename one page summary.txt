@@ -1,0 +1,21 @@
+SUMMARY OF NETFLIX DATASET ANALYSIS
+
+Data Cleaning
+1. Found and replaced empty values in the dataset
+2. Identified all duplicate values but only removed duplicate values with identical description, which turned out to be the same movie in different languages
+3. Renamed dataset headers and ensured standardization of values
+4. Removed invalid entries in the Ratings column
+
+Exploratory Data Analysis
+1. Determined the number of shows by type
+2. Determined the number of show by years released
+3. Determined the number of shows by country
+4. Determined the most common show rating
+5. Determined the most common show genre
+
+Top Insights
+1. The number of movies is more than double that of TV shows released which could indicate better performance.
+2. A steady rise in number of movies added per yer but peaked in 2019 with a steady decline afterwards.
+3. United states alone produces the most netflix shows, followed by india then UK.
+4. Most shows are made for mature audience which indicates that's the majority of their customer base.
+5. The most popular shows are Dramas and International Movies.
